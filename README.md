@@ -2,17 +2,17 @@
 
 Second Nature is an early-stage project. It intends to build AI software that learns from experience in ways people can observe, verify and trace.
 
-**Nothing described here has been independently verified. This page does not describe a working product.**
+**This repository does not describe a working product. The project's long-term aims have not been achieved, and linked development status updates report internal observations rather than publicly verifiable or externally audited evidence.**
 
 ## About this page
 
 | | |
 |---|---|
-| **Version** | 0.3 (2026-12-12) |
-| **Scope** | Introduction only: the project's name, intended purpose, design principles and how claims will be checked |
-| **Evidence status** | None. The proposed capabilities and design aims on this page are statements of intent, not results |
-| **Limitations** | No architecture, capability, performance, timeline or availability claims are made |
-| **Public evidence** | None yet |
+| **Version** | 0.4 (2026-12-28) |
+| **Scope** | Introduction (project name, intended purpose, design principles, claim-checking rules) and dated text-only development status updates |
+| **Evidence status** | Proposed capabilities and design aims remain statements of intent, not results. Linked updates summarize internal development-tier observations and internal independent checks only |
+| **Limitations** | No architecture specification, production security, reliability, performance, timeline or availability claims are made; linked updates are not public reproducibility packages |
+| **Public evidence** | None yet. A dated text-only development status report (2026-12-28) is linked below; supporting code and records remain private and are not publicly verifiable |
 
 ## What we intend
 
@@ -43,6 +43,10 @@ When we have results to share, each published claim will:
 
 Changes to this page are recorded in this repository's commit history.
 
+## Development updates
+
+- [2026-12-28 — Development checkpoint (text-only status report)](updates/2026-12-28-development-checkpoint.md) — plain-language summary of current internal progress, limitations, and next steps; not publicly verifiable or externally audited.
+
 ## What this repository is
 
-This repository holds only this introduction. It contains no source code and is not a specification. It is not open source, and no licence is granted.
+This repository holds this introduction and selected dated development status updates. It contains no source code and is not a specification. It is not open source, and no licence is granted.
